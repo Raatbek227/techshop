@@ -1,0 +1,62 @@
+@import '@fontsource-variable/inter';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+body {
+  @apply bg-white text-ink antialiased;
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-[1240px] px-5;
+  }
+  .btn {
+    @apply inline-flex h-12 items-center justify-center gap-2 rounded-xl px-6 text-[15px] font-semibold transition disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-primary {
+    @apply btn bg-accent text-white hover:bg-accent-hover;
+  }
+  .btn-outline {
+    @apply btn border border-line bg-white text-ink hover:border-ink;
+  }
+  .btn-dark {
+    @apply btn bg-ink text-white hover:bg-slate-800;
+  }
+  .btn-sm {
+    @apply h-10 px-4 text-sm;
+  }
+  .badge {
+    @apply inline-block rounded-full bg-accent-soft px-3 py-1.5 text-[13px] font-semibold text-accent;
+  }
+  .section {
+    @apply py-16 lg:py-24;
+  }
+  .section-title {
+    @apply text-3xl font-bold leading-tight tracking-tight lg:text-[40px];
+  }
+  .section-subtitle {
+    @apply mt-3 text-[17px] text-muted;
+  }
+  .card {
+    @apply rounded-xl2 border border-line bg-white;
+  }
+  .input {
+    @apply h-12 w-full rounded-xl border border-line bg-white px-4 text-[15px] outline-none transition placeholder:text-slate-400 focus:border-accent focus:ring-4 focus:ring-accent/10;
+  }
+  .textarea {
+    @apply input h-auto min-h-[110px] py-3;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-ink;
+  }
+  .prose-text p {
+    @apply mb-4 leading-relaxed;
+  }
+}
